@@ -992,7 +992,11 @@ nav button{min-width:clamp(78px,10.6vmin,132px)}
   nav button .pic{width:22px;height:22px}
   [data-mode=talk] nav button{font-size:.62rem;padding:0}
 }
-@media(max-width:340px) and (orientation:portrait){
+@media(max-width:359px) and (orientation:portrait){
+  .bar{left:max(5px,env(safe-area-inset-left));right:max(5px,env(safe-area-inset-right));gap:4px}
+  .bar nav{gap:0;padding:3px}
+  .bar .utility{gap:4px}
+  .bar .utility .round,[data-mode=talk] .bar #pick-voice{width:36px;height:36px}
   nav button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   nav button .pic{width:25px;height:25px}
 }
